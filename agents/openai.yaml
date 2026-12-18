@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频研读skill"
+  short_description: "本地语音识别与幻灯截图，形成严格统一术语、含证据对照的详细图文Word报告"
+  default_prompt: "使用 $video-reading 研读我指定的视频，按英文原题、讲者、详细图文内容和资料对照生成Word报告。"
